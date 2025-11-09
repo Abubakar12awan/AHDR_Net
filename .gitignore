@@ -1,0 +1,28 @@
+# cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info
+*.log
+
+# Virtualenvs
+.env/
+.venv/
+venv/
+real_ve/
+
+# Jupyter
+
+# Models / weights / large files
+
+# Data / generated outputs
+evaluation_results1/
+evaluation_results
+finetuning_run_01/
+GenerH5Data/
+imgs/
+
+# OS/editor
+.DS_Store
+*.swp
+EOF
